@@ -1,0 +1,7 @@
+streamlit
+librosa
+numpy
+soundfile
+scikit-learn
+matplotlib
+pandas
